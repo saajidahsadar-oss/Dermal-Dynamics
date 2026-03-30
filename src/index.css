@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", serif;
+
+  --color-brand-beige: #F5F2ED;
+  --color-brand-pink: #FDF5F5;
+  --color-brand-gold: #C5A059;
+  --color-brand-ink: #1A1A1A;
+  --color-brand-muted: #8E8E8E;
+}
+
+@layer base {
+  body {
+    @apply bg-white text-brand-ink font-sans;
+  }
+  h1, h2, h3, h4 {
+    @apply font-serif;
+  }
+}
+
+.glass-card {
+  @apply bg-white/80 backdrop-blur-md border border-white/20 shadow-sm;
+}
+
+.sticky-cta {
+  @apply fixed bottom-4 left-4 right-4 z-50 md:hidden;
+}
+
+.whatsapp-bubble {
+  @apply fixed bottom-20 right-6 z-50 bg-[#25D366] text-white p-4 rounded-full shadow-lg hover:scale-110 transition-transform;
+}
